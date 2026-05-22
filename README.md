@@ -95,8 +95,3 @@ curl -X POST http://localhost:8081/api/orders \
 curl http://localhost:8085/api/timelines/orders/<order-id>
 ```
 
-## Notes
-
-- The current repo is scaffolded for Java `21+`; your machine already has Java installed.
-- Maven was not available in the current environment while I created this project, so the code structure and configs are ready, but I could not run a full local build here yet.
-- If you want, I can next add tests, Dockerfiles for each service, or GitHub Actions CI.
